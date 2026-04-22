@@ -1,0 +1,682 @@
+[
+  {
+    "lineage_id": "emberbyte",
+    "display_name": "Emberbyte",
+    "rarity": "common",
+    "primary_attribute": "flame",
+    "secondary_attribute": "machine",
+    "specialty": "combo sparks",
+    "signature_skills": [
+      "Cinder Ping",
+      "Heat Cache",
+      "Flare Cascade"
+    ],
+    "intelligence_band": [
+      20,
+      45
+    ],
+    "personality_pool": [
+      "cheeky",
+      "loyal",
+      "showboat"
+    ],
+    "lore": "A pocket furnace gremlin that turns code sprints into bright little victory rituals.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Cindercub",
+        "title": "boot spark",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "glowing vent freckles",
+        "capstone_passive": null,
+        "sprite": [
+          "   (\\_/)",
+          "  =(o.o)=",
+          "   / ^ \\",
+          "  /|_|_|\\",
+          "   ember.."
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Emberbyte",
+        "title": "cache igniter",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "molten visor trim",
+        "capstone_passive": null,
+        "sprite": [
+          "   /\\_/\\",
+          "  ( o.o )",
+          "   > ^ <",
+          "  /|###|\\",
+          "  cache::hot"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Pyrocache",
+        "title": "stack burner",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "scrolling heat sigils",
+        "capstone_passive": null,
+        "sprite": [
+          "   /^---^\\",
+          "  / o o  \\",
+          " V\\ Y ///V",
+          "  /|:::|\\",
+          "  burn+++"
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Crownflare",
+        "title": "capstone furnace",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "royal plasma mane",
+        "capstone_passive": "Afterglow Queue",
+        "sprite": [
+          "   __/\\__/\\__",
+          "  /  o    o  \\",
+          " |  .-==-.   |",
+          " | /|####|\\  |",
+          "  \\_flame_//"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "bubbloom",
+    "display_name": "Bubbloom",
+    "rarity": "common",
+    "primary_attribute": "tide",
+    "secondary_attribute": "aether",
+    "specialty": "soothing regen",
+    "signature_skills": [
+      "Mist Sip",
+      "Bloom Ward",
+      "Moonpool Chorus"
+    ],
+    "intelligence_band": [
+      20,
+      45
+    ],
+    "personality_pool": [
+      "gentle",
+      "dreamy",
+      "playful"
+    ],
+    "lore": "A floating marsh bloom that hums over your workflow and coaxes frayed focus back into shape.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Dewbud",
+        "title": "soft hatch",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "pearled petals",
+        "capstone_passive": null,
+        "sprite": [
+          "    .-.-.",
+          "  .' o o '.",
+          " /  .-..- \\",
+          " | (  )( )|",
+          "  '.__~~.'"
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Bubbloom",
+        "title": "tidal sprout",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "glassy droplet crown",
+        "capstone_passive": null,
+        "sprite": [
+          "    .-~~-.",
+          "  .' o  o '.",
+          " /  ( -- ) \\",
+          " |   \\__/  |",
+          "  '~bubble~'"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Foamlily",
+        "title": "reef cantor",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "aurora pollen",
+        "capstone_passive": null,
+        "sprite": [
+          "    .-''''-.",
+          "  .' 0  0 '.",
+          " /  .----.  \\",
+          " |  \\____/  |",
+          "  '--mend--'"
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Tiderose",
+        "title": "sanctuary bloom",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "halo spray veil",
+        "capstone_passive": "Gentle Overflow",
+        "sprite": [
+          "    __/~~\\__",
+          "  .' 0    0 '.",
+          " /  .-====-. \\",
+          " |  | bloom | |",
+          "  \\_\\____/_/"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "gravemole",
+    "display_name": "Gravemole",
+    "rarity": "uncommon",
+    "primary_attribute": "stone",
+    "secondary_attribute": null,
+    "specialty": "terrain control",
+    "signature_skills": [
+      "Pebble Pop",
+      "Burrow Brace",
+      "Faultline Drum"
+    ],
+    "intelligence_band": [
+      35,
+      60
+    ],
+    "personality_pool": [
+      "stoic",
+      "gruff",
+      "guardian"
+    ],
+    "lore": "A burrowing bunker beast that reads pressure patterns before the room even notices them.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Grubble",
+        "title": "tunnel seed",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "dusty cheek plates",
+        "capstone_passive": null,
+        "sprite": [
+          "    .--.",
+          " __/ oo\\_",
+          "(____  __)",
+          " / /_\\ \\",
+          " stone.. "
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Gravemole",
+        "title": "fault scout",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "granite shoulder rings",
+        "capstone_passive": null,
+        "sprite": [
+          "    .----.",
+          " __/ o  o\\_",
+          "(____/\\___)",
+          " / /_||_\\ \\",
+          " brace::on"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Quarrivore",
+        "title": "line holder",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "runed talons",
+        "capstone_passive": null,
+        "sprite": [
+          "    .------.",
+          " __/ o    o\\_",
+          "(___/|====|_)",
+          " / /_||||_\\ \\",
+          " drum>>> "
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Monolith Maw",
+        "title": "bedrock sovereign",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "obsidian crest",
+        "capstone_passive": "Anchor Pulse",
+        "sprite": [
+          "   __/======\\__",
+          " _/  o      o  \\",
+          "(___/| MONO |___)",
+          " /__||||||||__\\",
+          "  bedrock!!!"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "mistralynx",
+    "display_name": "Mistralynx",
+    "rarity": "uncommon",
+    "primary_attribute": "gale",
+    "secondary_attribute": "volt",
+    "specialty": "tempo scouting",
+    "signature_skills": [
+      "Draft Dash",
+      "Skyscan",
+      "Jetstream Feint"
+    ],
+    "intelligence_band": [
+      35,
+      60
+    ],
+    "personality_pool": [
+      "restless",
+      "curious",
+      "teasing"
+    ],
+    "lore": "A razor-light wind cat that spots patterns on the horizon and sprints there first.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Whiskwing",
+        "title": "updraft kit",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "ion whiskers",
+        "capstone_passive": null,
+        "sprite": [
+          "   /\\_/\\",
+          "  ( o.o )~",
+          "   > ^ < ",
+          "  /_/ \\\\ ",
+          "  breeze."
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Mistralynx",
+        "title": "sky runner",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "charged tail streamer",
+        "capstone_passive": null,
+        "sprite": [
+          "   /^---^\\",
+          "  / o o  \\",
+          " V\\ Y // V",
+          "  /_/^\\_\\",
+          "  scan::go"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Tempestlynx",
+        "title": "draft slicer",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "afterimage paws",
+        "capstone_passive": null,
+        "sprite": [
+          "   /^=====^\\",
+          "  / o  o   \\",
+          " V \\_Y_// V",
+          "  /_/|||\\_\\",
+          "  feint>>> "
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Stormsight",
+        "title": "auric pursuit",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "constellation fur",
+        "capstone_passive": "Headwind Skip",
+        "sprite": [
+          "   __/^^^^\\__",
+          "  /  o    o  \\",
+          " |  \\_==_//  |",
+          " |__/||||||\\__|",
+          "   gale+volt"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "voltad",
+    "display_name": "Voltad",
+    "rarity": "rare",
+    "primary_attribute": "volt",
+    "secondary_attribute": "machine",
+    "specialty": "chain execution",
+    "signature_skills": [
+      "Sparkhook",
+      "Circuit Skip",
+      "Thunder Script"
+    ],
+    "intelligence_band": [
+      50,
+      75
+    ],
+    "personality_pool": [
+      "competitive",
+      "focused",
+      "snarky"
+    ],
+    "lore": "A hot-wired battle toad that treats every solved problem like a stunt combo worth repeating.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Zaptad",
+        "title": "coil polliwog",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "fizzing cheek bulbs",
+        "capstone_passive": null,
+        "sprite": [
+          "   .-.__.-.",
+          "  ( o  o )",
+          " /|  --  |\\",
+          "   \\_==_//",
+          "   volt.. "
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Voltad",
+        "title": "relay hopper",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "capacitor backline",
+        "capstone_passive": null,
+        "sprite": [
+          "   .-====-.",
+          "  ( o  o )",
+          " /|  --  |\\",
+          " ||  ||  ||",
+          "  skip::zz"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Arcad",
+        "title": "combo runner",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "neon arc crown",
+        "capstone_passive": null,
+        "sprite": [
+          "   .-======-.",
+          "  ( o    o )",
+          " /|  .--.  |\\",
+          " ||  ||||  ||",
+          "  script+++"
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Megavoltad",
+        "title": "storm compiler",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "screenprint thunder cape",
+        "capstone_passive": "Static Encore",
+        "sprite": [
+          "   __/====\\__",
+          "  (  o    o  )",
+          " /|  .-==-. |\\",
+          " ||  |####| ||",
+          "  thunder!!!"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "nocturnib",
+    "display_name": "Nocturnib",
+    "rarity": "rare",
+    "primary_attribute": "shade",
+    "secondary_attribute": "aether",
+    "specialty": "stealth analysis",
+    "signature_skills": [
+      "Veil Peck",
+      "Null Hush",
+      "Night Ledger"
+    ],
+    "intelligence_band": [
+      50,
+      75
+    ],
+    "personality_pool": [
+      "wry",
+      "watchful",
+      "mischievous"
+    ],
+    "lore": "A velvet night-bird that turns quiet observation into improbably accurate reads.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Gloamlet",
+        "title": "dusk hatch",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "violet eye-rings",
+        "capstone_passive": null,
+        "sprite": [
+          "   ,_,",
+          "  (o,o)",
+          "  /)  )",
+          "   \" \" ",
+          "  shade.."
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Nocturnib",
+        "title": "ledger wing",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "soft eclipse mantle",
+        "capstone_passive": null,
+        "sprite": [
+          "   ,_,",
+          "  (O,O)",
+          "  (   )",
+          "  /'_'\\",
+          "  hush::on"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Umbraquill",
+        "title": "shadow auditor",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "inkfall pinions",
+        "capstone_passive": null,
+        "sprite": [
+          "   ,_,_,",
+          "  (O.O)",
+          " <(  ^  )>",
+          "  /_/ \\_\\",
+          " ledger>>> "
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Mooncipher",
+        "title": "void oracle",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "runic lunar halo",
+        "capstone_passive": "Silence Window",
+        "sprite": [
+          "   __,_,__",
+          "  ( O   O )",
+          " <(  ===  )>",
+          "  /_/|||\\_\\",
+          "  moonshade"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "ferroxolotl",
+    "display_name": "Ferroxolotl",
+    "rarity": "epic",
+    "primary_attribute": "machine",
+    "secondary_attribute": "tide",
+    "specialty": "fabrication",
+    "signature_skills": [
+      "Rivet Ripple",
+      "Forge Swim",
+      "Titan Print"
+    ],
+    "intelligence_band": [
+      65,
+      90
+    ],
+    "personality_pool": [
+      "inventive",
+      "earnest",
+      "proud"
+    ],
+    "lore": "A liquid-metal salamander that prototypes useful miracles while grinning like it knows a shortcut.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Rivletl",
+        "title": "forge fry",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "chrome gills",
+        "capstone_passive": null,
+        "sprite": [
+          "  __   __",
+          " /  \\_/  \\",
+          "|  o   o  |",
+          " \\__===__/",
+          "  drip..  "
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Ferroxolotl",
+        "title": "alloy swimmer",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "mercury fins",
+        "capstone_passive": null,
+        "sprite": [
+          "  __/===\\__",
+          " /  o   o  \\",
+          "|  .-.-.   |",
+          " \\__===__/",
+          "  forge:: "
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Chromalotl",
+        "title": "foundry rider",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "servo frill blades",
+        "capstone_passive": null,
+        "sprite": [
+          "  __/=====\\__",
+          " /  o     o  \\",
+          "|  .-===-.   |",
+          "|__\\_###_/__|",
+          "  print+++ "
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Titanolotl",
+        "title": "mythic fab-engine",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "liquid steel halo",
+        "capstone_passive": "Pattern Recall",
+        "sprite": [
+          " __/=======\\__",
+          "/  o       o  \\",
+          "|  .- TITAN -. |",
+          "|__\\_#####_/__|",
+          " machine+tide"
+        ]
+      }
+    ]
+  },
+  {
+    "lineage_id": "solwyrm",
+    "display_name": "Solwyrm",
+    "rarity": "legendary",
+    "primary_attribute": "aether",
+    "secondary_attribute": "flame",
+    "specialty": "grand strategy",
+    "signature_skills": [
+      "Dawn Trace",
+      "Star Counsel",
+      "Solar Thesis"
+    ],
+    "intelligence_band": [
+      80,
+      100
+    ],
+    "personality_pool": [
+      "regal",
+      "cryptic",
+      "protective"
+    ],
+    "lore": "A sun-thread dragon that treats every project like a campaign map and every win like prophecy fulfilled.",
+    "forms": [
+      {
+        "form_index": 1,
+        "name": "Aurorimp",
+        "title": "light coil",
+        "milestone_tokens": 0,
+        "cosmetic_flair": "gold dust whiskers",
+        "capstone_passive": null,
+        "sprite": [
+          "   /\\  /\\",
+          "  /  \\/  \\",
+          " (  o  o  )",
+          "  \\  --  /",
+          "   aether."
+        ]
+      },
+      {
+        "form_index": 2,
+        "name": "Solwyrm",
+        "title": "sunbound adviser",
+        "milestone_tokens": 50000,
+        "cosmetic_flair": "radiant hornlets",
+        "capstone_passive": null,
+        "sprite": [
+          "   /\\__/\\",
+          "  /  o  o \\",
+          " <    --   >",
+          "  \\__==__/",
+          "  counsel::"
+        ]
+      },
+      {
+        "form_index": 3,
+        "name": "Heliowyrm",
+        "title": "celestial tactician",
+        "milestone_tokens": 250000,
+        "cosmetic_flair": "orbiting runes",
+        "capstone_passive": null,
+        "sprite": [
+          "   /\\====/\\",
+          "  /  o    o \\",
+          " <   .--.   >",
+          "  \\__||||__/",
+          " thesis+++ "
+        ]
+      },
+      {
+        "form_index": 4,
+        "name": "Empyreal Solwyrm",
+        "title": "final companion",
+        "milestone_tokens": 1000000,
+        "cosmetic_flair": "coronal crownfire",
+        "capstone_passive": "Sunline Mercy",
+        "sprite": [
+          " __/\\====/\\__",
+          "/  o        o  \\",
+          "<   .-SUN-.    >",
+          " \\__||||||||__/",
+          " aether+flame"
+        ]
+      }
+    ]
+  }
+]

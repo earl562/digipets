@@ -6,6 +6,7 @@ from abc import ABC, abstractmethod
 from typing import Dict, Any, Optional
 import json
 import os
+import subprocess
 
 
 class Gateway(ABC):
@@ -23,7 +24,7 @@ class Gateway(ABC):
         Fetch data from the external source.
         Returns a dictionary of data that the digipet can use.
         """
-        pass
+        raise NotImplementedError
 
     @abstractmethod
     def send_data(self, data: Dict[str, Any]) -> bool:
@@ -31,7 +32,7 @@ class Gateway(ABC):
         Send data to the external source (optional).
         Returns True if successful.
         """
-        pass
+        raise NotImplementedError
 
 
 class FileGateway(Gateway):
@@ -77,6 +78,57 @@ class ManualGateway(Gateway):
         return True
 
 
+class CommandGateway(Gateway):
+    """
+    A configurable shell gateway.
+
+    The command should write JSON to stdout so the pet can convert it into
+    experience, streaks, or any other app-specific signal.
+    """
+
+    def fetch_data(self) -> Dict[str, Any]:
+        command = self.config.get("command")
+        if not command:
+            return {}
+
+        try:
+            completed = subprocess.run(
+                command,
+                shell=True,
+                check=False,
+                capture_output=True,
+                text=True,
+            )
+        except OSError:
+            return {}
+
+        if completed.returncode != 0 or not completed.stdout.strip():
+            return {}
+
+        try:
+            return json.loads(completed.stdout)
+        except json.JSONDecodeError:
+            return {}
+
+    def send_data(self, data: Dict[str, Any]) -> bool:
+        command = self.config.get("send_command")
+        if not command:
+            return False
+
+        try:
+            completed = subprocess.run(
+                command,
+                shell=True,
+                check=False,
+                input=json.dumps(data),
+                capture_output=True,
+                text=True,
+            )
+        except OSError:
+            return False
+        return completed.returncode == 0
+
+
 def create_gateway(gateway_type: str, config: Dict[str, Any]) -> Optional[Gateway]:
     """
     Factory function to create a gateway instance.
@@ -84,6 +136,7 @@ def create_gateway(gateway_type: str, config: Dict[str, Any]) -> Optional[Gatewa
     gateways = {
         "file": FileGateway,
         "manual": ManualGateway,
+        "command": CommandGateway,
     }
     cls = gateways.get(gateway_type.lower())
     if cls:

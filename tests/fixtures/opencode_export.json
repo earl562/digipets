@@ -1,0 +1,32 @@
+{
+  "session": {
+    "id": "open-session-1",
+    "projectId": "project-xyz"
+  },
+  "events": [
+    {
+      "id": "evt-1",
+      "timestamp": "2026-04-22T14:40:00Z",
+      "usage": {
+        "inputTokens": 1000,
+        "cachedInputTokens": 250,
+        "outputTokens": 500,
+        "reasoningTokens": 250,
+        "totalTokens": 2000
+      },
+      "source": "assistant"
+    },
+    {
+      "id": "evt-2",
+      "timestamp": "2026-04-22T14:41:00Z",
+      "usage": {
+        "input_tokens": 2000,
+        "cached_input_tokens": 0,
+        "output_tokens": 1000,
+        "reasoning_tokens": 500,
+        "total_tokens": 3500
+      },
+      "source": "assistant"
+    }
+  ]
+}

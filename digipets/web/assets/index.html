@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Digipets Buddydex</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div class="chrome-grid"></div>
+    <header class="shell-header">
+      <div>
+        <p class="eyebrow">DIGIPETS WEB HABITAT</p>
+        <h1>Digipets Buddydex</h1>
+        <p class="subhead">A lineage encyclopedia and live pulse board for your single evolving companion.</p>
+      </div>
+      <div class="shell-stats">
+        <div class="shell-stat"><span>Lineages</span><strong id="total-lineages">8</strong></div>
+        <div class="shell-stat"><span>Forms</span><strong id="total-forms">32</strong></div>
+      </div>
+    </header>
+
+    <main class="app-layout">
+      <section class="panel hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">ACTIVE COMPANION</p>
+          <h2 id="active-name">Loading…</h2>
+          <p id="active-lineage" class="muted"></p>
+          <div class="pill-row" id="active-pills"></div>
+          <div class="meter-grid">
+            <article class="meter-card"><span>Bond</span><strong id="bond-value"></strong></article>
+            <article class="meter-card"><span>Energy</span><strong id="energy-value"></strong></article>
+            <article class="meter-card"><span>Satiety</span><strong id="satiety-value"></strong></article>
+            <article class="meter-card"><span>Mischief</span><strong id="mischief-value"></strong></article>
+          </div>
+        </div>
+        <div class="hero-sprite">
+          <pre id="active-sprite"></pre>
+        </div>
+      </section>
+
+      <section class="panel filters-panel">
+        <div>
+          <p class="eyebrow">SEARCH THE DEX</p>
+          <h3>Find a lineage</h3>
+        </div>
+        <label>
+          <span>Search</span>
+          <input id="search-input" type="search" placeholder="Search by name, specialty, attribute…" />
+        </label>
+        <label>
+          <span>Rarity</span>
+          <select id="rarity-filter">
+            <option value="all">All rarities</option>
+            <option value="common">Common</option>
+            <option value="uncommon">Uncommon</option>
+            <option value="rare">Rare</option>
+            <option value="epic">Epic</option>
+            <option value="legendary">Legendary</option>
+          </select>
+        </label>
+        <label>
+          <span>Attribute</span>
+          <select id="attribute-filter">
+            <option value="all">All attributes</option>
+            <option value="flame">Flame</option>
+            <option value="tide">Tide</option>
+            <option value="stone">Stone</option>
+            <option value="gale">Gale</option>
+            <option value="volt">Volt</option>
+            <option value="shade">Shade</option>
+            <option value="aether">Aether</option>
+            <option value="machine">Machine</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="panel dex-panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">BUDDYDEX</p>
+            <h3>Lineage Index</h3>
+          </div>
+          <p id="dex-count" class="muted"></p>
+        </div>
+        <div id="dex-grid" class="dex-grid"></div>
+      </section>
+
+      <section class="panel detail-panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">LINEAGE DETAIL</p>
+            <h3 id="detail-title">Select a lineage</h3>
+          </div>
+          <p id="detail-rarity" class="muted"></p>
+        </div>
+        <p id="detail-lore" class="detail-copy"></p>
+        <div class="detail-meta" id="detail-meta"></div>
+        <div id="detail-skills" class="pill-row"></div>
+        <div id="forms-grid" class="forms-grid"></div>
+      </section>
+
+      <section class="panel pulse-panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">PULSE</p>
+            <h3>Usage + Milestones</h3>
+          </div>
+        </div>
+        <div class="pulse-layout">
+          <div>
+            <h4>Host totals</h4>
+            <ul id="host-totals" class="stack-list"></ul>
+          </div>
+          <div>
+            <h4>Milestones</h4>
+            <ul id="milestones" class="stack-list"></ul>
+          </div>
+          <div>
+            <h4>Recent events</h4>
+            <ul id="recent-events" class="stack-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <template id="dex-card-template">
+      <button class="dex-card" type="button">
+        <div class="card-head">
+          <span class="card-badge"></span>
+          <span class="card-active">ACTIVE</span>
+        </div>
+        <h4></h4>
+        <p class="card-attributes"></p>
+        <p class="card-specialty"></p>
+        <div class="card-forms"></div>
+      </button>
+    </template>
+
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>
